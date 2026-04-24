@@ -62,6 +62,7 @@ A curated list of awesome TON ecosystem.
 - [GramScan](https://gramscan.io/main) - TON blockchain explorer explorer by TON Labs
 - [TonWeb](https://github.com/toncenter/tonweb) - 
 JavaScript API for TON
+- [GiftMarketCap](https://gmc.mystars.tg/?utm_source=awesometon&utm_medium=github&utm_campaign=listing_gmc) - Real-time floor-price tracker for Telegram Gifts across TON-based marketplaces including Tonnel, Portals, Fragment, Telegram Resale, and Getgems. Highlights arbitrage spreads between venues.
 
 ## Telegram Bots and Faucets
 
@@ -71,6 +72,7 @@ JavaScript API for TON
 - [@TrackingTONupdates](https://t.me/TrackingTONupdates) - Telegram bot post message there about any new commits into original repo (03.07.2019: 27 members).
 - [Faucet for TON](https://faucet.copperbits.io) - UI friendly faucet to get test Grams.
 - [TON Gram Faucet](https://faucet.grmhub.com) - Open source faucet where you can request test Grams
+- [@my_stars_tg_bot](https://t.me/my_stars_tg_bot/app) - Telegram Mini App for topping up Telegram Premium and Telegram Stars with TON or USDT. Payments settle on TON Network within a minute; works globally for self-top-ups and gifting to any @username. Web version at [mystars.tg](https://mystars.tg/?utm_source=awesometon&utm_medium=github&utm_campaign=listing).
 
 ## Articles & Videos
 
