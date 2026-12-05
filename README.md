@@ -71,6 +71,7 @@ JavaScript API for TON
 - [@TrackingTONupdates](https://t.me/TrackingTONupdates) - Telegram bot post message there about any new commits into original repo (03.07.2019: 27 members).
 - [Faucet for TON](https://faucet.copperbits.io) - UI friendly faucet to get test Grams.
 - [TON Gram Faucet](https://faucet.grmhub.com) - Open source faucet where you can request test Grams
+- [Dehemoon (@dehemoon_game_bot)](https://t.me/dehemoon_game_bot/app) - Real-time 2.5D medieval strategy MMO (5,000+ players) with a player-driven P2P TON diamond economy, running in Telegram Mini Apps and browsers.
 
 ## Articles & Videos
 
