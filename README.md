@@ -34,6 +34,8 @@ A curated list of awesome TON ecosystem.
 - [Community version on GitHub](https://github.com/copperbits/TON) - community version with added features.
 
 
+- [IMBA Wallet](https://ton.app/app/imbawallet) - Multi-chain TON & USDT Telegram Mini App wallet (`@imbawallet_bot`) with instant virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs, and ~20,000 digital gift cards.
+
 ## SDKs, Client Libraries and toolkits
 
 - [TON Python API client](https://github.com/formony/ton_client) - Python remote API client for [Telegram Open Network] blockchain
