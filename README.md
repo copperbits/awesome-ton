@@ -72,6 +72,8 @@ JavaScript API for TON
 - [Faucet for TON](https://faucet.copperbits.io) - UI friendly faucet to get test Grams.
 - [TON Gram Faucet](https://faucet.grmhub.com) - Open source faucet where you can request test Grams
 
+- [XORA](https://t.me/xora_finance_bot/app) - Custodial Telegram Mini App and web wallet supporting native GRAM on TON alongside XRP, BTC, TRX, and XLM deposits and cross-chain swaps.
+
 ## Articles & Videos
 
 - [Telegram Open Network (TON), Polkadot, Cosmos Network](https://medium.com/@buttonwallet/telegram-open-network-ton-polkadot-cosmos-network-future-of-blockchains-7b466b8f2e40) - Review by Button wallet.
